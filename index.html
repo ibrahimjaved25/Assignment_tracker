@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="main div">
+
+       <div class="container">
+
+         <div class="budget_div">
+                 <h3>Budget</h3>
+                 <input id="amount" onclick="Total_amount()" type="number" placeholder="Enter Total amount "><br><br>
+                 <button onclick="setBudget()";>Set Budget</button>
+
+        </div>
+
+        <div class="Expenses_div">
+            <h3>Expenses</h3>
+            <input id="title" type="text" placeholder="Enter Title of Project"><br>
+            <input id="cost" type="number" placeholder="Enter Cost of Project"><br><br>
+            <button onclick="checkAmount()" >Check Amount</button>
+        </div>
+       </div>
+
+
+   <div class="budget-box">
+           <div  class="section">
+                  <h3  >Total Budget</h3>
+                   <p id="Budget">0</p>
+          </div>
+
+         <div class="section" >
+              <h3>Expenses</h3>
+              <p id="Expenses" >0</p>
+         </div>
+
+          <div class="section">
+               <h3>Balance</h3>
+                <p id="Balance" >0</p>
+          </div>
+
+   </div>
+    
+   <br>
+    <div class="list">
+        <h3>Expensive list </h3>
+        <table class="table" border="1">
+    <tr>
+    <th>Project Title</th>
+    <th>Expense Amount</th>
+    <th>Action</th>
+</tr>
+    
+    <tbody id="tableData">
+
+    </tbody>
+</table>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+    
+   
+
+
+
+
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
